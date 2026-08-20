@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="26" fill="#262c3a"/>
+  <g stroke="#f0a030" stroke-width="1.6" stroke-linecap="round" opacity=".55">
+    <line x1="20" y1="86" x2="26" y2="81"/>
+    <line x1="32" y1="62" x2="37" y2="66"/>
+    <line x1="45" y1="51" x2="49" y2="55"/>
+    <line x1="60" y1="47" x2="60" y2="52"/>
+    <line x1="75" y1="51" x2="71" y2="55"/>
+    <line x1="88" y1="62" x2="83" y2="66"/>
+    <line x1="100" y1="86" x2="94" y2="81"/>
+  </g>
+  <path d="M 20 86 A 40 40 0 0 1 100 86" stroke="#f0a030" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M 83 52 A 40 40 0 0 1 100 86" stroke="#e83030" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <line x1="60" y1="90" x2="81" y2="54" stroke="#f0a030" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="60" cy="90" r="4" fill="#f0a030"/>
+  <text x="60" y="108" text-anchor="middle" fill="#f0a030" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">TUNE</text>
+</svg>
